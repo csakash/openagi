@@ -1,0 +1,115 @@
+# Project Structure Template: Software
+# Use this template for building applications, tools, and software systems
+
+type: software
+
+directories:
+  - .project
+  - .project/handoffs
+  - .agents
+  - docs
+  - artifacts
+  - src
+  - tests
+
+initial_files:
+  - path: .project/goal.md
+    description: Original human input (verbatim)
+    content: |
+      # Project Goal
+
+      {goal}
+
+  - path: .project/status.yaml
+    description: Current project status
+    content: |
+      status: initialized
+      phase: 0
+      phase_name: "Setup"
+      progress: 0
+      created_at: {timestamp}
+
+  - path: .project/decisions-log.json
+    description: All Founder decisions
+    content: "[]"
+
+  - path: README.md
+    description: Project documentation
+    content: |
+      # {project_name}
+
+      ## Overview
+      {brief_description}
+
+      ## Getting Started
+      (To be filled in by Developer agent)
+
+      ## Project Structure
+      - `docs/` - Documentation and specifications
+      - `src/` - Source code
+      - `tests/` - Test files
+      - `.project/` - Project metadata
+      - `.agents/` - Agent workspaces
+
+typical_team:
+  - pm
+  - designer
+  - developer
+  - tester
+
+phases:
+  - name: "Research & Planning"
+    description: "Understand requirements and create PRD"
+    agents:
+      - pm
+      - designer
+    parallel: true
+    outputs:
+      - docs/prd.md
+      - docs/design-research.md
+    human_checkpoint: true
+
+  - name: "Design & Specification"
+    description: "Create design system and specifications"
+    agents:
+      - designer
+    outputs:
+      - docs/design-doc.md
+      - docs/design-system.md
+    human_checkpoint: false
+
+  - name: "Development"
+    description: "Build the application"
+    agents:
+      - developer
+    outputs:
+      - src/
+      - tests/
+    human_checkpoint: true
+
+  - name: "Testing"
+    description: "Test the application thoroughly"
+    agents:
+      - tester
+    outputs:
+      - docs/test-report.md
+    human_checkpoint: false
+
+  - name: "Bug Fixing & Polish"
+    description: "Fix bugs and prepare for delivery"
+    agents:
+      - developer
+      - tester
+    parallel: false
+    outputs:
+      - docs/final-report.md
+    human_checkpoint: true
+
+success_criteria:
+  - All P0 features implemented
+  - All tests passing
+  - No critical bugs
+  - Documentation complete
+  - Code committed and pushed
+
+typical_duration_hours: 4-8

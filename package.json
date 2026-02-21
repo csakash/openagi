@@ -1,0 +1,9 @@
+{
+  "name": "agi-platform",
+  "version": "0.1.0",
+  "description": "AGI Platform — The System That Builds Anything",
+  "private": true,
+  "scripts": {
+    "setup": "cd scripts/browser && npm install && npx playwright install chromium"
+  }
+}

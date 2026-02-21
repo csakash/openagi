@@ -1,0 +1,102 @@
+# Project Structure Template: Research
+# Use this template for research projects, market analysis, competitive analysis
+
+type: research
+
+directories:
+  - .project
+  - .project/handoffs
+  - .agents
+  - docs
+  - artifacts
+  - artifacts/sources
+  - artifacts/data
+
+initial_files:
+  - path: .project/goal.md
+    description: Original human input (verbatim)
+    content: |
+      # Research Goal
+
+      {goal}
+
+  - path: .project/status.yaml
+    description: Current project status
+    content: |
+      status: initialized
+      phase: 0
+      phase_name: "Setup"
+      progress: 0
+      created_at: {timestamp}
+
+  - path: .project/decisions-log.json
+    description: All Founder decisions
+    content: "[]"
+
+  - path: README.md
+    description: Project documentation
+    content: |
+      # {project_name}
+
+      ## Research Overview
+      {brief_description}
+
+      ## Deliverables
+      - `docs/research-report.md` - Main research report
+      - `docs/sources.md` - Annotated source list
+      - `artifacts/` - Supporting materials
+
+      ## Project Structure
+      - `docs/` - Reports and documentation
+      - `artifacts/sources/` - Screenshots, transcripts
+      - `artifacts/data/` - Collected data
+
+typical_team:
+  - researcher
+  - analyst
+  - writer
+
+phases:
+  - name: "Research Planning"
+    description: "Define research questions and methodology"
+    agents:
+      - researcher
+    outputs:
+      - docs/research-plan.md
+    human_checkpoint: true
+
+  - name: "Data Collection"
+    description: "Gather information from sources"
+    agents:
+      - researcher
+    outputs:
+      - artifacts/sources/
+      - docs/raw-findings.md
+    human_checkpoint: false
+
+  - name: "Analysis"
+    description: "Analyze and synthesize findings"
+    agents:
+      - analyst
+    outputs:
+      - docs/analysis.md
+      - artifacts/data/
+    human_checkpoint: false
+
+  - name: "Report Writing"
+    description: "Create final research report"
+    agents:
+      - writer
+    outputs:
+      - docs/research-report.md
+      - docs/executive-summary.md
+    human_checkpoint: true
+
+success_criteria:
+  - Research questions answered
+  - Multiple sources cited
+  - Data properly analyzed
+  - Clear recommendations
+  - Professional report
+
+typical_duration_hours: 2-4

@@ -1,0 +1,101 @@
+# Project Structure Template: Content
+# Use this template for content creation: articles, reports, presentations, marketing
+
+type: content
+
+directories:
+  - .project
+  - .project/handoffs
+  - .agents
+  - docs
+  - artifacts
+  - artifacts/images
+  - artifacts/drafts
+
+initial_files:
+  - path: .project/goal.md
+    description: Original human input (verbatim)
+    content: |
+      # Content Goal
+
+      {goal}
+
+  - path: .project/status.yaml
+    description: Current project status
+    content: |
+      status: initialized
+      phase: 0
+      phase_name: "Setup"
+      progress: 0
+      created_at: {timestamp}
+
+  - path: .project/decisions-log.json
+    description: All Founder decisions
+    content: "[]"
+
+  - path: README.md
+    description: Project documentation
+    content: |
+      # {project_name}
+
+      ## Content Overview
+      {brief_description}
+
+      ## Deliverables
+      - `docs/` - Final content
+      - `artifacts/drafts/` - Draft versions
+
+      ## Project Structure
+      - `docs/` - Final deliverables
+      - `artifacts/images/` - Visual assets
+      - `artifacts/drafts/` - Work in progress
+
+typical_team:
+  - researcher
+  - writer
+  - designer
+
+phases:
+  - name: "Strategy & Research"
+    description: "Define content strategy and research"
+    agents:
+      - researcher
+    outputs:
+      - docs/content-brief.md
+      - docs/research-notes.md
+    human_checkpoint: true
+
+  - name: "Content Creation"
+    description: "Write the content"
+    agents:
+      - writer
+    outputs:
+      - artifacts/drafts/
+      - docs/content.md
+    human_checkpoint: true
+
+  - name: "Visual Design"
+    description: "Create visual elements if needed"
+    agents:
+      - designer
+    outputs:
+      - artifacts/images/
+      - docs/visual-guide.md
+    human_checkpoint: false
+
+  - name: "Review & Polish"
+    description: "Final review and refinement"
+    agents:
+      - writer
+    outputs:
+      - docs/final/
+    human_checkpoint: true
+
+success_criteria:
+  - Meets content brief
+  - Appropriate tone and style
+  - Error-free
+  - Properly formatted
+  - Ready for publication
+
+typical_duration_hours: 1-3
