@@ -115,7 +115,7 @@ Begin executing your task now. Remember to:
 # Using -p for non-interactive mode
 if command -v claude &> /dev/null; then
     claude -p "$COMBINED_PROMPT" \
-        --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebFetch" \
+        --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch" \
         --max-turns 100 \
         2>&1 | tee "$AGENT_DIR/execution-log.txt"
 

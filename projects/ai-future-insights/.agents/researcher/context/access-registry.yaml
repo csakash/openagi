@@ -1,0 +1,40 @@
+# Access Registry: AI Future Insights
+# Generated: 2026-02-22
+
+chrome:
+  profile_path: "/Users/akashmunshi/Library/Application Support/Google/Chrome"
+  profile_available: true
+  chrome_running: true  # Note: Chrome is currently running
+  authenticated_sites: []  # Not needed for this project
+  public_sites:
+    - news.microsoft.com
+    - ibm.com
+    - technologyreview.com
+    - foundationcapital.com
+    - understandingai.org
+
+cli_tools:
+  git: {installed: true, authenticated: true}
+  gh: {installed: true, authenticated: true, user: "csakash"}
+  node: {installed: true, version: "24.3.0"}
+  npm: {installed: true, version: "11.4.2"}
+  npx: {installed: true}
+  python3: {installed: true, version: "3.12.10"}
+  docker: {installed: true}
+  ffmpeg: {installed: true}
+  curl: {installed: true}
+  jq: {installed: true}
+
+services:
+  github: {available: true, can_create_repos: true}
+  vercel: {available: false, note: "Not authenticated"}
+  gcloud: {available: true, account: "akash.munshi@styledotme.com"}
+
+web_access:
+  method: "WebSearch and WebFetch tools"
+  note: "Agents will use Claude Code's built-in web tools instead of browser automation"
+  browser_needed: false
+
+human_preferences:
+  close_chrome_for_agents: false  # Not needed - using WebFetch instead
+  install_missing_tools: false

@@ -1,0 +1,38 @@
+# Project Definition: AI Future Insights Website
+
+project_name: ai-future-insights
+type: software
+classification: CONTENT + SOFTWARE (Research-driven website)
+
+## Goal Summary
+Research the latest expert blogs and articles about the future of AI (2025-2026),
+then build a clean, modern website that presents these insights in an engaging way.
+
+## Scope
+in_scope:
+  - Research AI future predictions from authoritative sources
+  - Extract key themes, trends, and insights
+  - Build a static website (HTML/CSS/JS)
+  - Modern, responsive design
+  - Proper source citations
+
+out_of_scope:
+  - Backend/database
+  - User authentication
+  - Dynamic content updates
+  - Deployment (unless requested)
+
+## Deliverables
+1. Research report with curated blog/article summaries
+2. Static website with:
+   - Hero section with key stats
+   - Blog summaries section
+   - Key trends overview
+   - Source citations
+3. Documentation
+
+## Success Metrics
+- 5+ authoritative sources researched
+- Clean, modern UI
+- Mobile responsive
+- All sources properly cited

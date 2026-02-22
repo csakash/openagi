@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "generated_at": "2026-02-22T10:45:00Z",
+    "sources_count": 6,
+    "themes_count": 8,
+    "purpose": "Structured data for Developer agent to build AI Future Insights website"
+  },
+  "blogs": [
+    {
+      "id": "microsoft-7-trends-2026",
+      "source": "Microsoft",
+      "title": "What's next in AI: 7 trends to watch in 2026",
+      "url": "https://news.microsoft.com/source/features/ai/whats-next-in-ai-7-trends-to-watch-in-2026/",
+      "date": "2025-12",
+      "author": "Microsoft Source",
+      "key_points": [
+        "AI agents will become digital coworkers with security protections similar to humans",
+        "AI will amplify human achievement rather than replace humans",
+        "Repository intelligence will transform software development",
+        "Quantum computing entering 'years not decades' era",
+        "AI becoming central to scientific research process",
+        "AI infrastructure will get smarter and more efficient",
+        "AI is learning the language of code and context behind it"
+      ],
+      "quotes": [
+        {
+          "text": "The future isn't about replacing humans. It's about amplifying them.",
+          "attribution": "Aparna Chennapragada, Chief Product Officer for AI Experiences"
+        },
+        {
+          "text": "Every agent should have similar security protections as humans... to ensure agents don't turn into 'double agents' carrying unchecked risk.",
+          "attribution": "Vasu Jakkal, Corporate Vice President of Microsoft Security"
+        },
+        {
+          "text": "AI will generate hypotheses, use tools and apps that control scientific experiments, and collaborate with both human and AI research colleagues.",
+          "attribution": "Peter Lee, President of Microsoft Research"
+        }
+      ],
+      "themes": ["agentic-ai", "enterprise-ai", "quantum-computing", "healthcare-ai", "scientific-discovery"],
+      "statistics": [
+        {"value": "50M+", "context": "health questions answered daily by Copilot and Bing"},
+        {"value": "85.5%", "context": "accuracy of Microsoft AI Diagnostic Orchestrator vs 20% for physicians"},
+        {"value": "1B", "context": "commits pushed annually (25% YoY increase)"},
+        {"value": "4.5B", "context": "people lacking essential health services globally"}
+      ]
+    },
+    {
+      "id": "ibm-ai-tech-trends-2026",
+      "source": "IBM",
+      "title": "The trends that will shape AI and tech in 2026",
+      "url": "https://www.ibm.com/think/news/ai-tech-trends-predictions-2026",
+      "date": "2025-12",
+      "author": "IBM Think",
+      "key_points": [
+        "2026 marks first time quantum computer outperforms classical systems",
+        "Competition shifting from models to systems - orchestration is key",
+        "Agentic AI expanding with super agents and agent-to-agent protocols",
+        "Non-human AI identities will outnumber human users",
+        "Hardware efficiency becoming key strategy over unlimited scaling",
+        "AI sovereignty is mission-critical for 93% of executives"
+      ],
+      "quotes": [
+        {
+          "text": "We've moved past theory. Today, we're using the industry's best-available quantum computers for real use cases.",
+          "attribution": "Jamie Garcia, Director of Strategic Growth & Quantum Partnerships"
+        },
+        {
+          "text": "We can't keep scaling compute, so the industry must scale efficiency instead.",
+          "attribution": "Kaoutar El Maghraoui, Principal Research Scientist"
+        },
+        {
+          "text": "The model itself is not going to be the main differentiator.",
+          "attribution": "Gabe Goodhart, Chief Architect"
+        }
+      ],
+      "themes": ["quantum-computing", "agentic-ai", "enterprise-ai", "security-governance", "open-source"],
+      "statistics": [
+        {"value": "93%", "context": "of executives consider AI sovereignty mission-critical"}
+      ]
+    },
+    {
+      "id": "mit-tr-whats-next-ai-2026",
+      "source": "MIT Technology Review",
+      "title": "What's next for AI in 2026",
+      "url": "https://www.technologyreview.com/2026/01/05/1130662/whats-next-for-ai-in-2026/",
+      "date": "2026-01",
+      "author": "MIT Technology Review",
+      "key_points": [
+        "Chinese open-source models (DeepSeek, Qwen) gaining traction in US startups",
+        "AI-driven shopping projected to reach $3-5 trillion annually by 2030",
+        "US regulatory battles between Trump administration and states",
+        "LLMs making scientific discoveries via evolutionary algorithms",
+        "High-stakes legal battles over AI liability and defamation"
+      ],
+      "quotes": [
+        {
+          "text": "The gap between Chinese releases and Western development will keep shrinking—from months to weeks, and sometimes less.",
+          "attribution": "MIT Technology Review analysis"
+        }
+      ],
+      "themes": ["open-source", "ecommerce-transformation", "regulatory-legal", "scientific-discovery"],
+      "statistics": [
+        {"value": "$3-5T", "context": "AI-driven shopping projected annually by 2030"},
+        {"value": "$263B", "context": "online purchases driven by AI during 2025 holiday season"},
+        {"value": "8.85M", "context": "downloads for Qwen2.5-1.5B-Instruct"},
+        {"value": "21%", "context": "of holiday purchases involved AI assistance"}
+      ]
+    },
+    {
+      "id": "foundation-capital-ai-2026",
+      "source": "Foundation Capital",
+      "title": "Where AI is headed in 2026",
+      "url": "https://foundationcapital.com/where-ai-is-headed-in-2026/",
+      "date": "2026-01",
+      "author": "Foundation Capital",
+      "key_points": [
+        "Enterprise AI moving from pilots to production deployments",
+        "Decision traces creating data moats for competitive advantage",
+        "Context graphs as trillion-dollar opportunity",
+        "Gemini predicted to overtake ChatGPT in user share",
+        "Cursor-like interfaces becoming default for knowledge work",
+        "At least one high-profile AI agent security incident expected"
+      ],
+      "quotes": [
+        {
+          "text": "2026 is when startups catch up to the ambition, and when enterprises move from pilots to production.",
+          "attribution": "Foundation Capital"
+        },
+        {
+          "text": "Once good enough intelligence is everywhere, usage flows to wherever it's most convenient.",
+          "attribution": "Foundation Capital analysis on Gemini vs ChatGPT"
+        },
+        {
+          "text": "Intelligence will become embedded in the places where work happens.",
+          "attribution": "Foundation Capital on Cursor-like interfaces"
+        }
+      ],
+      "themes": ["enterprise-ai", "market-investment", "security-governance", "agentic-ai"],
+      "statistics": [
+        {"value": "$115B", "context": "OpenAI projected cumulative losses through 2029"},
+        {"value": "87% → 68%", "context": "ChatGPT's chatbot traffic share decline"},
+        {"value": "18%", "context": "Gemini's chatbot traffic share"}
+      ]
+    },
+    {
+      "id": "deloitte-agentic-ai-strategy-2026",
+      "source": "Deloitte",
+      "title": "Agentic AI Strategy 2026",
+      "url": "https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/agentic-ai-strategy.html",
+      "date": "2026",
+      "author": "Deloitte Insights",
+      "key_points": [
+        "Only 11% of organizations actively using agentic AI in production",
+        "40% of agentic AI projects predicted to fail by 2027 due to legacy systems",
+        "15% of work decisions will be autonomous by 2028 (from zero in 2024)",
+        "Agent washing occurring - vendors rebranding automation as agents",
+        "Agents need HR-like management: onboarding, performance tracking, lifecycle management",
+        "Graduated autonomy levels: augmentation, automation, true autonomy"
+      ],
+      "quotes": [
+        {
+          "text": "Don't simply pave the cow path. Instead, take advantage of this AI evolution to reimagine how agents can best collaborate.",
+          "attribution": "Deloitte research"
+        },
+        {
+          "text": "True agents are already here. You're just not using them. If you're waiting until the technology is more mature, you're going to be in trouble because it's already there.",
+          "attribution": "Wharton professor"
+        },
+        {
+          "text": "It's hybrid by design. It's not going to substitute for people, but it's going to change what they do today, allowing them to invest their time on more valuable work.",
+          "attribution": "Insurance executive"
+        }
+      ],
+      "themes": ["agentic-ai", "enterprise-ai", "security-governance"],
+      "statistics": [
+        {"value": "11%", "context": "of organizations actively using agentic AI in production"},
+        {"value": "38%", "context": "of organizations piloting agentic AI solutions"},
+        {"value": "40%+", "context": "of agentic AI projects predicted to fail by 2027"},
+        {"value": "15%", "context": "of work decisions autonomous by 2028 (from 0% in 2024)"},
+        {"value": "48%", "context": "of organizations struggle with data searchability"},
+        {"value": "42%", "context": "of organizations still developing agentic strategy roadmaps"}
+      ]
+    },
+    {
+      "id": "sapphire-ventures-10-predictions-2026",
+      "source": "Sapphire Ventures",
+      "title": "2026 Outlook: 10 AI Predictions",
+      "url": "https://sapphireventures.com/blog/2026-outlook-10-ai-predictions-shaping-enterprise-infrastructure-the-next-wave-of-innovation/",
+      "date": "2026-01",
+      "author": "Sapphire Ventures",
+      "key_points": [
+        "OpenAI and Anthropic positioned for $1T+ IPOs combined",
+        "50+ AI-native companies will hit $250M ARR in 2026",
+        "Data center energy demand to double by 2030",
+        "Power constraints becoming bigger bottleneck than compute",
+        "Robotics VC funding reached $22.2B (69% YoY increase)",
+        "AI critical to defense operations integration"
+      ],
+      "quotes": [
+        {
+          "text": "The biggest issue we are now having is not a compute glut, but it's power — it's sort of the ability to get the builds done fast enough.",
+          "attribution": "Satya Nadella, Microsoft CEO"
+        }
+      ],
+      "themes": ["market-investment", "infrastructure", "enterprise-ai"],
+      "statistics": [
+        {"value": "800M+", "context": "OpenAI weekly active users"},
+        {"value": "$20B", "context": "OpenAI pacing toward annual revenue"},
+        {"value": "$70B", "context": "Anthropic 2028 ARR forecast"},
+        {"value": "245GW", "context": "US data center capacity in development"},
+        {"value": "$22.2B", "context": "Robotics VC funding (69% YoY increase)"},
+        {"value": "50+", "context": "AI-native companies expected to hit $250M ARR"},
+        {"value": "$5-7T", "context": "Infrastructure investment by decade's end"}
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "agentic-ai",
+      "name": "Agentic AI",
+      "description": "AI agents becoming digital coworkers capable of autonomous task execution, multi-step reasoning, and collaboration with humans and other agents.",
+      "sources_mentioning": ["Microsoft", "IBM", "Foundation Capital", "Deloitte", "Sapphire Ventures"],
+      "key_insights": [
+        "40% of enterprise apps will embed AI agents by end of 2026",
+        "Only 11% of organizations currently have agents in production",
+        "Agent-to-agent protocols (MCP, ACP, A2A) moving to production",
+        "Super agents will operate across multiple tools seamlessly",
+        "Agents require HR-like management frameworks"
+      ],
+      "icon_suggestion": "robot"
+    },
+    {
+      "id": "enterprise-ai",
+      "name": "Enterprise AI Production",
+      "description": "The transition from AI experimentation and pilots to production deployments that deliver measurable business value.",
+      "sources_mentioning": ["Microsoft", "IBM", "Foundation Capital", "Deloitte", "Sapphire Ventures"],
+      "key_insights": [
+        "2026 is the year enterprises move from pilots to production",
+        "Decision traces and context graphs create competitive moats",
+        "Multi-model strategies replacing single-vendor approaches",
+        "Legacy system integration is the biggest barrier",
+        "Cursor-like interfaces becoming standard for knowledge work"
+      ],
+      "icon_suggestion": "building"
+    },
+    {
+      "id": "quantum-computing",
+      "name": "Quantum Computing",
+      "description": "Quantum computers reaching the milestone of outperforming classical systems for specific use cases.",
+      "sources_mentioning": ["Microsoft", "IBM"],
+      "key_insights": [
+        "2026 marks first quantum advantage achievement",
+        "Entering 'years, not decades' era for practical applications",
+        "Expected applications: drug development, materials science, financial optimization",
+        "Microsoft's Majorana 1 uses topological qubits for error detection",
+        "Hybrid computing combining quantum, AI, and supercomputers"
+      ],
+      "icon_suggestion": "atom"
+    },
+    {
+      "id": "healthcare-ai",
+      "name": "Healthcare AI",
+      "description": "AI transformation in healthcare moving beyond diagnostics to treatment planning and addressing global health worker shortages.",
+      "sources_mentioning": ["Microsoft"],
+      "key_insights": [
+        "Microsoft AI Diagnostic Orchestrator: 85.5% accuracy vs 20% for physicians",
+        "50M+ health questions answered daily by AI",
+        "Addressing 11M health worker shortage projected by 2030",
+        "Moving from diagnostics to symptom triage and treatment planning",
+        "Democratizing access for 4.5B people lacking essential services"
+      ],
+      "icon_suggestion": "heart-pulse"
+    },
+    {
+      "id": "open-source",
+      "name": "Open Source AI",
+      "description": "The rise of open-source models, particularly from China, challenging proprietary incumbents and democratizing AI development.",
+      "sources_mentioning": ["IBM", "MIT Technology Review", "Foundation Capital", "Sapphire Ventures"],
+      "key_insights": [
+        "Chinese models (DeepSeek, Qwen) gaining significant traction",
+        "Open-source models 1-2 orders of magnitude cheaper",
+        "Smaller, domain-specific models outperforming frontier models for many tasks",
+        "Gap between Chinese and Western releases shrinking to weeks",
+        "Driving edge deployment and data sovereignty adoption"
+      ],
+      "icon_suggestion": "code-branch"
+    },
+    {
+      "id": "infrastructure",
+      "name": "AI Infrastructure",
+      "description": "The physical infrastructure powering AI, including data centers, energy constraints, and hardware efficiency strategies.",
+      "sources_mentioning": ["Microsoft", "IBM", "Sapphire Ventures"],
+      "key_insights": [
+        "Power constraints becoming bigger bottleneck than compute",
+        "Data center energy demand to double by 2030",
+        "245GW US capacity in development",
+        "$5-7T infrastructure investment by decade's end",
+        "Hardware efficiency replacing unlimited scaling as strategy"
+      ],
+      "icon_suggestion": "server"
+    },
+    {
+      "id": "security-governance",
+      "name": "Security & Governance",
+      "description": "Managing AI security risks, establishing governance frameworks, and building trust as agents gain more privileges.",
+      "sources_mentioning": ["Microsoft", "IBM", "Foundation Capital", "Deloitte"],
+      "key_insights": [
+        "93% of executives consider AI sovereignty mission-critical",
+        "At least one high-profile AI agent incident expected in 2026",
+        "Non-human AI identities will outnumber human users",
+        "Zero-trust principles essential for AI agents",
+        "Graduated autonomy levels for managing agent decision-making"
+      ],
+      "icon_suggestion": "shield-check"
+    },
+    {
+      "id": "market-investment",
+      "name": "Market & Investment",
+      "description": "The AI market landscape including IPOs, funding trends, and company growth trajectories.",
+      "sources_mentioning": ["MIT Technology Review", "Foundation Capital", "Sapphire Ventures"],
+      "key_insights": [
+        "OpenAI and Anthropic positioned for historic IPOs",
+        "OpenAI: 800M+ weekly active users, $20B ARR trajectory",
+        "50+ AI-native companies will hit $250M ARR",
+        "AI-driven e-commerce: $263B in 2025 holiday season",
+        "Robotics VC funding: $22.2B (69% YoY increase)"
+      ],
+      "icon_suggestion": "trending-up"
+    }
+  ],
+  "statistics": [
+    {
+      "id": "enterprise-agent-adoption",
+      "stat": "40%",
+      "context": "Enterprise apps will embed AI agents by end of 2026",
+      "source": "Gartner",
+      "category": "agentic-ai"
+    },
+    {
+      "id": "production-adoption",
+      "stat": "11%",
+      "context": "Organizations actively using agentic AI in production",
+      "source": "Deloitte",
+      "category": "enterprise-ai"
+    },
+    {
+      "id": "ai-shopping-2030",
+      "stat": "$3-5T",
+      "context": "AI-driven shopping projected annually by 2030",
+      "source": "MIT Technology Review",
+      "category": "market-investment"
+    },
+    {
+      "id": "holiday-purchases-2025",
+      "stat": "$263B",
+      "context": "Online purchases driven by AI during 2025 holiday season",
+      "source": "Salesforce",
+      "category": "market-investment"
+    },
+    {
+      "id": "openai-users",
+      "stat": "800M+",
+      "context": "OpenAI weekly active users",
+      "source": "Sapphire Ventures",
+      "category": "market-investment"
+    },
+    {
+      "id": "openai-arr",
+      "stat": "$20B",
+      "context": "OpenAI pacing toward annual revenue",
+      "source": "Sapphire Ventures",
+      "category": "market-investment"
+    },
+    {
+      "id": "data-center-capacity",
+      "stat": "245GW",
+      "context": "US data center capacity in development",
+      "source": "Wood Mackenzie",
+      "category": "infrastructure"
+    },
+    {
+      "id": "health-questions-daily",
+      "stat": "50M+",
+      "context": "Health questions answered daily by Copilot and Bing",
+      "source": "Microsoft",
+      "category": "healthcare-ai"
+    },
+    {
+      "id": "diagnostic-accuracy",
+      "stat": "85.5%",
+      "context": "Microsoft AI Diagnostic Orchestrator accuracy vs 20% for physicians",
+      "source": "Microsoft",
+      "category": "healthcare-ai"
+    },
+    {
+      "id": "ai-sovereignty",
+      "stat": "93%",
+      "context": "Executives consider AI sovereignty mission-critical",
+      "source": "IBM",
+      "category": "security-governance"
+    },
+    {
+      "id": "agentic-failure-rate",
+      "stat": "40%+",
+      "context": "Agentic AI projects predicted to fail by 2027",
+      "source": "Gartner",
+      "category": "enterprise-ai"
+    },
+    {
+      "id": "infrastructure-investment",
+      "stat": "$5-7T",
+      "context": "Infrastructure investment by decade's end",
+      "source": "Sapphire Ventures",
+      "category": "infrastructure"
+    },
+    {
+      "id": "robotics-funding",
+      "stat": "$22.2B",
+      "context": "Robotics VC funding in 2025 (69% YoY increase)",
+      "source": "Sapphire Ventures",
+      "category": "market-investment"
+    },
+    {
+      "id": "autonomous-decisions",
+      "stat": "15%",
+      "context": "Work decisions autonomous by 2028 (from 0% in 2024)",
+      "source": "Gartner",
+      "category": "agentic-ai"
+    }
+  ],
+  "key_quotes": [
+    {
+      "id": "amplify-humans",
+      "text": "The future isn't about replacing humans. It's about amplifying them.",
+      "attribution": "Aparna Chennapragada",
+      "role": "Chief Product Officer for AI Experiences",
+      "organization": "Microsoft",
+      "theme": "agentic-ai"
+    },
+    {
+      "id": "security-protections",
+      "text": "Every agent should have similar security protections as humans... to ensure agents don't turn into 'double agents' carrying unchecked risk.",
+      "attribution": "Vasu Jakkal",
+      "role": "Corporate Vice President of Microsoft Security",
+      "organization": "Microsoft",
+      "theme": "security-governance"
+    },
+    {
+      "id": "scale-efficiency",
+      "text": "We can't keep scaling compute, so the industry must scale efficiency instead.",
+      "attribution": "Kaoutar El Maghraoui",
+      "role": "Principal Research Scientist",
+      "organization": "IBM",
+      "theme": "infrastructure"
+    },
+    {
+      "id": "models-not-differentiator",
+      "text": "The model itself is not going to be the main differentiator.",
+      "attribution": "Gabe Goodhart",
+      "role": "Chief Architect",
+      "organization": "IBM",
+      "theme": "enterprise-ai"
+    },
+    {
+      "id": "pilots-to-production",
+      "text": "2026 is when startups catch up to the ambition, and when enterprises move from pilots to production.",
+      "attribution": "Foundation Capital",
+      "role": "",
+      "organization": "Foundation Capital",
+      "theme": "enterprise-ai"
+    },
+    {
+      "id": "power-constraint",
+      "text": "The biggest issue we are now having is not a compute glut, but it's power — it's sort of the ability to get the builds done fast enough.",
+      "attribution": "Satya Nadella",
+      "role": "CEO",
+      "organization": "Microsoft",
+      "theme": "infrastructure"
+    },
+    {
+      "id": "reimagine-workflows",
+      "text": "Don't simply pave the cow path. Instead, take advantage of this AI evolution to reimagine how agents can best collaborate.",
+      "attribution": "Deloitte",
+      "role": "",
+      "organization": "Deloitte",
+      "theme": "agentic-ai"
+    },
+    {
+      "id": "agents-already-here",
+      "text": "True agents are already here. You're just not using them. If you're waiting until the technology is more mature, you're going to be in trouble because it's already there.",
+      "attribution": "Wharton professor",
+      "role": "",
+      "organization": "Wharton",
+      "theme": "agentic-ai"
+    }
+  ],
+  "timeline_milestones": [
+    {
+      "year": "2026",
+      "milestone": "40% of enterprise apps embed AI agents",
+      "source": "Gartner"
+    },
+    {
+      "year": "2026",
+      "milestone": "First quantum computer outperforms classical systems",
+      "source": "IBM, Microsoft"
+    },
+    {
+      "year": "2026",
+      "milestone": "Potential OpenAI and/or Anthropic IPO",
+      "source": "Foundation Capital, Sapphire Ventures"
+    },
+    {
+      "year": "2027",
+      "milestone": "40%+ of agentic AI projects predicted to fail due to legacy systems",
+      "source": "Gartner"
+    },
+    {
+      "year": "2028",
+      "milestone": "15% of work decisions made autonomously",
+      "source": "Gartner"
+    },
+    {
+      "year": "2029",
+      "milestone": "OpenAI projected $115B cumulative losses",
+      "source": "Foundation Capital"
+    },
+    {
+      "year": "2030",
+      "milestone": "AI-driven shopping reaches $3-5T annually",
+      "source": "MIT Technology Review"
+    },
+    {
+      "year": "2030",
+      "milestone": "Data center energy demand doubles",
+      "source": "Sapphire Ventures"
+    }
+  ],
+  "website_sections_suggestion": [
+    {
+      "section": "hero",
+      "headline": "The Future of AI: 2026 and Beyond",
+      "subheadline": "From pilots to production: How AI is transforming enterprise, healthcare, and scientific discovery"
+    },
+    {
+      "section": "key-themes",
+      "description": "Display the 8 major themes as interactive cards with icons, key stats, and expandable details"
+    },
+    {
+      "section": "by-the-numbers",
+      "description": "Animated statistics section showcasing the most impactful numbers"
+    },
+    {
+      "section": "expert-insights",
+      "description": "Quote carousel featuring key quotes from industry leaders"
+    },
+    {
+      "section": "source-perspectives",
+      "description": "Tabbed or accordion view showing insights from each source"
+    },
+    {
+      "section": "timeline",
+      "description": "Visual timeline of predicted milestones from 2026-2030"
+    },
+    {
+      "section": "deep-dives",
+      "description": "Individual theme pages with full analysis"
+    }
+  ]
+}

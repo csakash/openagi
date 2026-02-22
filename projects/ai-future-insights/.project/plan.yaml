@@ -1,0 +1,50 @@
+# Execution Plan: AI Future Insights Website
+
+project: ai-future-insights
+created_at: "2026-02-22"
+total_phases: 2
+
+team:
+  - role: researcher
+    purpose: "Research AI future blogs and extract key insights"
+  - role: developer
+    purpose: "Build the website presenting the research findings"
+
+phases:
+  - phase: 1
+    name: "Research"
+    description: "Find and analyze latest AI future predictions from authoritative sources"
+    agents:
+      - researcher
+    outputs:
+      - docs/research-report.md
+      - docs/sources.md
+      - .agents/researcher/output/blog-summaries.json
+    estimated_turns: 50
+    human_checkpoint: false
+
+  - phase: 2
+    name: "Development"
+    description: "Build a modern static website presenting the research findings"
+    agents:
+      - developer
+    inputs:
+      - .project/handoffs/researcher-to-developer.md
+      - docs/research-report.md
+    outputs:
+      - src/index.html
+      - src/css/styles.css
+      - src/js/main.js
+    estimated_turns: 50
+    human_checkpoint: true
+
+dependencies:
+  developer:
+    requires: researcher
+    handoff: ".project/handoffs/researcher-to-developer.md"
+
+success_criteria:
+  - "5+ authoritative sources researched and summarized"
+  - "Clean, modern responsive website"
+  - "All sources properly cited with links"
+  - "Website runs locally via simple HTTP server"
